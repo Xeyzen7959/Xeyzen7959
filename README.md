@@ -19,7 +19,6 @@ I build AI applications, computer vision projects, embedded systems, and tools f
 
 <p>
   <img src="assets/tech-stack-tools.svg" alt="Python, C#, C++, JavaScript, TypeScript, React, Arduino, and Git" height="44" />
-  <img src="assets/kali-linux.svg" alt="Kali Linux" height="44" />
 </p>
 
 | Area | Technologies & focus |
@@ -28,7 +27,7 @@ I build AI applications, computer vision projects, embedded systems, and tools f
 | **AI engineering** | AI applications · Computer vision · Facial recognition |
 | **Web & desktop** | React · Desktop tools · Data visualization |
 | **Embedded systems** | Arduino · ESP32 · Serial communication · Sensors |
-| **Operating systems** | MacOS · Kali Linux |
+| **Operating systems** | MacOS |
 | **Version control** | Git · GitHub |
 
 ### `Projects`
@@ -75,20 +74,6 @@ Customer-support demo with simulated AI answers, citations, and human handoff.
 </td>
 </tr>
 </table>
-
-### `Commit activity`
-
-<!-- contribution-graph-config
-{
-  "username": "Xeyzen7959",
-  "start": "2025-04-16",
-  "end": "today",
-  "accent": "#ef4444",
-  "includePrivate": true
-}
--->
-
-<img src="assets/commit-performance-110e4bbe31e2.svg" alt="Monthly GitHub commit performance from April 2025 to today" width="100%" />
 
 ### `Connect with me`
 
